@@ -1,0 +1,112 @@
+{
+  "schema": "irblaster.share",
+  "version": 1,
+  "kind": "collection",
+  "remotes": [
+    {
+      "id": 12,
+      "buttons": [
+        {
+          "id": "69f3d384-df33-4cbc-a1ae-c647841f5d5b",
+          "code": 16711935,
+          "rawData": null,
+          "frequency": null,
+          "image": "power",
+          "isImage": false,
+          "necBitOrder": null,
+          "protocol": null,
+          "protocolParams": null,
+          "iconCodePoint": null,
+          "iconFontFamily": null,
+          "iconFontPackage": null,
+          "iconColor": null,
+          "buttonColor": 4294198070
+        },
+        {
+          "id": "a71c502a-60ef-402d-b463-8858b0f6196e",
+          "code": 16716031,
+          "rawData": null,
+          "frequency": null,
+          "image": "timing",
+          "isImage": false,
+          "necBitOrder": null,
+          "protocol": null,
+          "protocolParams": null,
+          "iconCodePoint": null,
+          "iconFontFamily": null,
+          "iconFontPackage": null,
+          "iconColor": null,
+          "buttonColor": 4283215696
+        },
+        {
+          "id": "f717628c-60d1-4f60-b51f-2a2451aab4a6",
+          "code": 16732415,
+          "rawData": null,
+          "frequency": null,
+          "image": "Color",
+          "isImage": false,
+          "necBitOrder": null,
+          "protocol": null,
+          "protocolParams": null,
+          "iconCodePoint": null,
+          "iconFontFamily": null,
+          "iconFontPackage": null,
+          "iconColor": null,
+          "buttonColor": 4282339765
+        },
+        {
+          "id": "e1b25df5-8eed-490e-b992-7b19390f0de2",
+          "code": 16728319,
+          "rawData": null,
+          "frequency": null,
+          "image": "Set to continuous",
+          "isImage": false,
+          "necBitOrder": null,
+          "protocol": null,
+          "protocolParams": null,
+          "iconCodePoint": null,
+          "iconFontFamily": null,
+          "iconFontPackage": null,
+          "iconColor": null,
+          "buttonColor": null
+        },
+        {
+          "id": "65384f34-8d77-4572-8edf-45f25a298bf1",
+          "code": 16744703,
+          "rawData": null,
+          "frequency": null,
+          "image": "Set to intermittent",
+          "isImage": false,
+          "necBitOrder": null,
+          "protocol": null,
+          "protocolParams": null,
+          "iconCodePoint": null,
+          "iconFontFamily": null,
+          "iconFontPackage": null,
+          "iconColor": null,
+          "buttonColor": null
+        },
+        {
+          "id": "37fdc9c8-623f-4bae-87f6-72a9c1a2845a",
+          "code": 16748799,
+          "rawData": null,
+          "frequency": null,
+          "image": "Big/small",
+          "isImage": false,
+          "necBitOrder": null,
+          "protocol": null,
+          "protocolParams": null,
+          "iconCodePoint": null,
+          "iconFontFamily": null,
+          "iconFontPackage": null,
+          "iconColor": null,
+          "buttonColor": null
+        }
+      ],
+      "name": "diffuser",
+      "useNewStyle": false
+    }
+  ],
+  "macros": [],
+  "images": {}
+}
